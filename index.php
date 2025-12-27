@@ -11,5 +11,6 @@ require 'includes/const.php'
 <body>
     <h1>Greetings</h1>
     <p>Bonjour je m'appelle <?= NOM . " " . PRENOM . " " .  "J'ai " . AGE ?>  ?></p>
+    <p>Mon premier deploiement sur render</p>
 </body>
 </html>
